@@ -3,9 +3,6 @@
 This repository contains small Playwright examples and exercises used for learning and experimentation.
 
 ## Prerequisites
-- Node.js (16+ recommended)
-- npm or yarn
-- Playwright (installed per project instructions)
 
 ## Quick setup
 Open a terminal in the project root and run:
@@ -28,3 +25,5 @@ npx playwright test
 
 ## Contact
 Open an issue or contact the repository owner for questions.
+
+_Committed automatically to force a new commit for GitHub push._
